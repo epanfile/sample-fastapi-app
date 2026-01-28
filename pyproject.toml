@@ -1,0 +1,19 @@
+[project]
+name = "fastapi-uv-app"
+version = "0.1.0"
+description = "FastAPI app with uv"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]",
+    "uvicorn[standard]",
+]
+
+[dependency-groups]
+dev = [
+    "debugpy>=1.8.1",
+    "ruff>=0.6.0",
+]
+
+[build-system]
+requires = []
+build-backend = ""
